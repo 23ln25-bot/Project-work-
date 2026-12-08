@@ -4,36 +4,96 @@
   <meta charset="UTF-8">
   <title>Портфоліо</title>
   <style>
-    .portfolio {
-      border: 1px solid black;
-      padding: 10px;
-      text-align: center;
-      background-color: gray;
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: darkred;
     }
 
-    .main {
-      border: 1px solid black;
+    header {
+      border: 2px solid darkred;
+      padding: 15px;
+      text-align: center;
+      background-color: darkred;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    main {
+      border: 2px solid darkred;
       padding: 20px;
       margin-top: 10px;
-      height: 300px;
+      background-color: white;
     }
 
-    .footer {
-      border: 1px solid black;
+    .credo {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .content {
+      display: flex;
+      gap: 20px;
+    }
+
+    .photo {
+      width: 200px;
+      height: 250px;
+      background-color: darkred;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .info {
+      flex: 1;
+      border: 2px solid darkred;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: white;
+    }
+
+    footer {
+      border: 2px solid darkred;
       padding: 10px;
       text-align: center;
+      margin-top: 10px;
+      background-color: darkred;
+      color: white;
     }
   </style>
 </head>
 <body>
 
-  <div class="portfolio">Портфоліо</div>
+  <header>ПОРТФОЛІО</header>
 
-  <div class="main"></div>
+  <main>
+    <div class="credo">
+      <b>МОЄ ЖИТТЄВЕ КРЕДО:</b><br>
+      кашу їж, маму слухай, мʼязи качай, друзів не ображай, штангу за собою розбирай
+    </div>
 
-  <div class="footer">Дата</div>
+    <div class="content">
+      <div class="photo">МІСЦЕ ДЛЯ ФОТО</div>
+
+      <div class="info">
+        <p><b>Прізвище імʼя:</b> Рибак Дарʼя</p>
+        <p><b>Дата народження:</b> 26.01.2010</p>
+        <p><b>Місце навчання:</b> Ніжинський ліцей Ніжинської міської ради при НДУ</p>
+        <p><b>Сфери інтересів:</b> спорт, читання, іноземна мова</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>2026 &copy; Рибак Дарʼя</footer>
 
 </body>
 </html>
+
 
 
